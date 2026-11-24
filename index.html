@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ARCAN — Criação de Sites Profissionais em Amparo e Região</title>
+  <meta name="description" content="A ARCAN desenvolve sites institucionais, landing pages e presença digital sob medida para empresas de Amparo - SP e Circuito das Águas. Rápidos, seguros e feitos para gerar clientes.">
+  <meta name="theme-color" content="#080808">
+
+  <!-- Open Graph / Compartilhamento -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="ARCAN">
+  <meta property="og:title" content="ARCAN — Sites Profissionais para Empresas de Amparo e Região">
+  <meta property="og:description" content="Sites institucionais, landing pages e presença digital com design sob medida, carregamento rápido e atendimento próximo em Amparo - SP.">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Google Fonts: Michroma (logo e display estendido) + Manrope (UI e textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Michroma&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Dados Estruturados (SEO Local) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "ARCAN",
+      "description": "Criação de sites institucionais, landing pages, e-commerce e presença digital para empresas de Amparo - SP e região.",
+      "areaServed": [
+        { "@type": "City", "name": "Amparo" },
+        { "@type": "City", "name": "Pedreira" },
+        { "@type": "City", "name": "Serra Negra" },
+        { "@type": "City", "name": "Jaguariúna" },
+        { "@type": "City", "name": "Monte Alegre do Sul" }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Amparo",
+        "addressRegion": "SP",
+        "addressCountry": "BR"
+      },
+      "priceRange": "$$"
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <!-- Cabeçalho Principal com Barra de Progresso de Leitura -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand-logo" href="#topo" aria-label="ARCAN — Página inicial">
+        <span translate="no">ARCAN</span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#segmentos">Para Quem Fazemos</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#solucoes">Soluções</a></li>
+          <li><a href="#processo">Como Funciona</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm btn-shimmer" href="#contato">
+          <span>Solicitar Orçamento</span>
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menu de navegação"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- Gaveta de Navegação Mobile -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="mobile-drawer" id="mobile-drawer" aria-label="Menu móvel" hidden>
+    <div class="drawer-header">
+      <span class="brand-logo" translate="no">ARCAN</span>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Fechar menu de navegação">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-nav" aria-label="Links do menu móvel">
+      <a href="#segmentos">Para Quem Fazemos</a>
+      <a href="#diferenciais">Diferenciais</a>
+      <a href="#solucoes">Soluções</a>
+      <a href="#processo">Como Funciona</a>
+      <a href="#duvidas">Dúvidas Frequentes</a>
+    </nav>
+    <div class="drawer-footer">
+      <a class="btn btn-primary btn-block btn-shimmer" href="#contato"><span>Solicitar Orçamento</span></a>
+      <a class="btn btn-outline btn-block" href="https://wa.me/5519999990000?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20ARCAN%20e%20gostaria%20de%20conversar%20sobre%20um%20site%20para%20minha%20empresa." target="_blank" rel="noopener noreferrer">
+        Conversar no WhatsApp
+      </a>
+    </div>
+  </aside>
+
+  <main id="conteudo-principal">
+    <!-- Hero Section com Grade Interativa + Spotlight -->
+    <section class="hero" id="hero-stage" aria-labelledby="hero-titulo">
+      <div class="hero-dot-grid" aria-hidden="true"></div>
+      <div class="hero-spotlight" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy hero-reveal">
+          <div class="location-pill">
+            <span class="status-pulse" aria-hidden="true">
+              <span class="status-ping"></span>
+              <span class="status-dot"></span>
+            </span>
+            <span>Amparo&nbsp;–&nbsp;SP e Circuito das Águas</span>
+          </div>
+
+          <h1 id="hero-titulo" class="hero-title">
+            Sites profissionais que transformam buscas locais em clientes reais.
+          </h1>
+
+          <p class="hero-lead">
+            A <strong translate="no">ARCAN</strong> projeta e desenvolve sites rápidos, seguros e sob medida para empresas da nossa região que buscam presença digital à altura do trabalho que entregam — com atendimento próximo e conversa clara do início ao fim.
+          </p>
+
+          <div class="hero-cta-group">
+            <a class="btn btn-primary btn-lg btn-shimmer magnetic-btn" href="#contato">
+              <span>Pedir Proposta Personalizada</span>
+            </a>
+            <a class="btn btn-secondary btn-lg magnetic-btn" href="#segmentos">
+              <span>Ver Exemplos por Segmento</span>
+            </a>
+          </div>
+
+          <dl class="hero-metrics" aria-label="Indicadores técnicos dos projetos ARCAN">
+            <div class="metric-item">
+              <dt>Carregamento</dt>
+              <dd>&lt;&nbsp;1,5&nbsp;s</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Em celulares</dt>
+              <dd>100&nbsp;%</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Atendimento</dt>
+              <dd>Local</dd>
+            </div>
+          </dl>
+        </div>
+
+        <!-- Demonstração Interativa de Nichos com Border Beam + 3D Tilt + Sliding Pill -->
+        <div class="hero-showcase hero-reveal hero-reveal-delay" id="segmentos" aria-label="Prévia interativa de projetos por segmento">
+          <div class="showcase-header">
+            <p class="showcase-caption">Veja na prática como estruturamos cada tipo de negócio:</p>
+            <div class="niche-tabs" id="niche-tabs" role="tablist" aria-label="Segmentos atendidos pela ARCAN">
+              <div class="niche-tab-indicator" id="niche-tab-indicator" aria-hidden="true"></div>
+              <button type="button" role="tab" id="tab-clinicas" aria-selected="true" aria-controls="panel-showcase" data-niche="clinicas">
+                Clínicas
+              </button>
+              <button type="button" role="tab" id="tab-escritorios" aria-selected="false" aria-controls="panel-showcase" data-niche="escritorios" tabindex="-1">
+                Escritórios
+              </button>
+              <button type="button" role="tab" id="tab-restaurantes" aria-selected="false" aria-controls="panel-showcase" data-niche="restaurantes" tabindex="-1">
+                Restaurantes
+              </button>
+              <button type="button" role="tab" id="tab-comercios" aria-selected="false" aria-controls="panel-showcase" data-niche="comercios" tabindex="-1">
+                Comércio &amp; Indústria
+              </button>
+            </div>
+          </div>
+
+          <div class="tilt-stage" id="tilt-stage">
+            <div class="browser-frame beam-card" id="panel-showcase" role="tabpanel" aria-labelledby="tab-clinicas" aria-live="polite">
+              <div class="tilt-glare" aria-hidden="true"></div>
+              <div class="browser-chrome">
+                <div class="browser-dots" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="browser-url">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <rect x="5" y="11" width="14" height="10" rx="2"></rect>
+                    <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                  </svg>
+                  <span id="preview-url">clinicavitaamparo.com.br</span>
+                </div>
+                <span class="browser-badge" id="preview-tag">SSL Ativo</span>
+              </div>
+
+              <div class="browser-viewport" id="preview-canvas">
+                <div class="mock-topbar">
+                  <span class="mock-brand" id="preview-brand">Clínica Vita Amparo</span>
+                  <span class="mock-action" id="preview-nav-cta">Agendar Consulta</span>
+                </div>
+                <div class="mock-hero">
+                  <div class="mock-hero-text">
+                    <span class="mock-label" id="preview-kicker">Odontologia &amp; Estética Facial</span>
+                    <p class="mock-headline" id="preview-headline">Atendimento humanizado no centro de Amparo.</p>
+                    <p class="mock-sub" id="preview-desc">Especialistas em implantes, lentes de contato dental e ortodontia digital com avaliação agendada pelo WhatsApp.</p>
+                    <div class="mock-buttons">
+                      <span class="mock-btn-primary" id="preview-cta">Agendar pelo WhatsApp</span>
+                      <span class="mock-btn-ghost" id="preview-secondary">Ver Especialidades</span>
+                    </div>
+                  </div>
+                  <div class="mock-stats-panel">
+                    <div class="mock-stat-card">
+                      <span class="mock-stat-value" id="preview-metric-1">Google 4,9★</span>
+                      <span class="mock-stat-label" id="preview-metric-1-label">Avaliações locais integradas</span>
+                    </div>
+                    <div class="mock-stat-card">
+                      <span class="mock-stat-value" id="preview-metric-2">1 clique</span>
+                      <span class="mock-stat-label" id="preview-metric-2-label">Direto para a recepção</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="mock-features" id="preview-highlights">
+                  <span>Mapa e rota integrados</span>
+                  <span>Corpo clínico com CRO</span>
+                  <span>Convênios e horários</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="showcase-note" id="preview-note">
+            Foco em clínicas e saúde: transmitir confiança imediata, facilitar o agendamento pelo celular e aparecer nas buscas locais do Google.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faixa Marquee Contínua de Segmentos (com controle acessível de pausa) -->
+    <section class="sectors-strip" aria-label="Empresas e segmentos que atendemos">
+      <div class="container sectors-bar">
+        <p class="sectors-heading">Projetado para quem move a economia local</p>
+
+        <div class="marquee-shell" id="sectors-marquee">
+          <div class="marquee-track">
+            <ul class="marquee-group">
+              <li>Clínicas e Consultórios</li>
+              <li>Advocacia e Contabilidade</li>
+              <li>Comércios e Lojas</li>
+              <li>Restaurantes e Cafés</li>
+              <li>Indústrias e Distribuidoras</li>
+              <li>Prestadores de Serviço</li>
+              <li>Imobiliárias e Construtoras</li>
+              <li>Academias e Estética</li>
+            </ul>
+            <ul class="marquee-group" aria-hidden="true">
+              <li>Clínicas e Consultórios</li>
+              <li>Advocacia e Contabilidade</li>
+              <li>Comércios e Lojas</li>
+              <li>Restaurantes e Cafés</li>
+              <li>Indústrias e Distribuidoras</li>
+              <li>Prestadores de Serviço</li>
+              <li>Imobiliárias e Construtoras</li>
+              <li>Academias e Estética</li>
+            </ul>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          class="marquee-toggle"
+          id="marquee-toggle"
+          aria-pressed="false"
+          aria-label="Pausar rolagem de segmentos"
+        >
+          <svg class="icon-pause" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <rect x="6" y="4" width="4" height="16" rx="1"></rect>
+            <rect x="14" y="4" width="4" height="16" rx="1"></rect>
+          </svg>
+          <svg class="icon-play" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" hidden>
+            <polygon points="6 4 20 12 6 20 6 4"></polygon>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- Diferenciais ARCAN — Bento Grid Interativo com Spotlight -->
+    <section class="section" id="diferenciais" aria-labelledby="diferenciais-titulo">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <h2 id="diferenciais-titulo" class="section-title">
+            Por que empresas da região escolhem a <span translate="no">ARCAN</span>
+          </h2>
+          <p class="section-subtitle">
+            Não entregamos páginas genéricas nem falamos em código difícil. Cada decisão visual e técnica tem um único papel: fortalecer sua marca e facilitar o contato do seu cliente.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Card Grande 1: Identidade Exclusiva -->
+          <article class="bento-card bento-span-7 spotlight-card reveal-on-scroll">
+            <div class="bento-content">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <h3>Identidade exclusiva</h3>
+              <p>
+                Criamos o layout do zero respeitando as cores, o posicionamento e a personalidade do seu negócio. Sua empresa deixa de parecer igual à concorrência.
+              </p>
+            </div>
+            <div class="bento-visual visual-tokens" aria-hidden="true">
+              <div class="token-swatch-row">
+                <span class="swatch-chip swatch-bg"><span>#080808</span></span>
+                <span class="swatch-chip swatch-surface"><span>#141414</span></span>
+                <span class="swatch-chip swatch-red"><span>#E50914</span></span>
+                <span class="swatch-chip swatch-red-dark"><span>#B20710</span></span>
+              </div>
+              <div class="token-type-bar">
+                <span class="type-sample-display" translate="no">Aa</span>
+                <div class="type-bars">
+                  <span></span>
+                  <span></span>
+                </div>
+                <span class="type-tag">Design Sob Medida</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Velocidade Extrema com Medidor Circular -->
+          <article class="bento-card bento-span-5 spotlight-card reveal-on-scroll">
+            <div class="bento-content">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <h3>Velocidade imediata</h3>
+              <p>
+                Mais de 70&nbsp;% dos acessos em Amparo vêm do celular. Páginas leves que abrem rápido mesmo no 4G, sem fazer o cliente esperar.
+              </p>
+            </div>
+            <div class="bento-visual visual-speed" aria-hidden="true">
+              <div class="speed-gauge">
+                <svg viewBox="0 0 96 96" class="gauge-svg">
+                  <circle class="gauge-track" cx="48" cy="48" r="39"></circle>
+                  <circle class="gauge-fill" cx="48" cy="48" r="39"></circle>
+                </svg>
+                <div class="gauge-center">
+                  <strong class="gauge-score" data-count-target="99">99</strong>
+                  <span>Score</span>
+                </div>
+              </div>
+              <div class="speed-meta">
+                <span>Abertura rápida</span>
+                <strong>&lt;&nbsp;1,5&nbsp;s no 4G</strong>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Preparado para o Google Local -->
+          <article class="bento-card bento-span-5 spotlight-card reveal-on-scroll">
+            <div class="bento-content">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  <path d="M11 8v6"></path>
+                  <path d="M8 11h6"></path>
+                </svg>
+              </div>
+              <h3>Preparado para o Google</h3>
+              <p>
+                Estrutura técnica limpa e dados locais configurados para que seu negócio apareça quando alguém pesquisar pelo seu serviço na cidade.
+              </p>
+            </div>
+            <div class="bento-visual visual-seo" aria-hidden="true">
+              <div class="seo-searchbar">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <span>seu serviço em Amparo SP</span>
+              </div>
+              <div class="seo-result-row">
+                <span class="seo-rank">1º</span>
+                <div class="seo-result-lines">
+                  <strong>Sua Empresa — Amparo - SP</strong>
+                  <span>Site oficial · Avaliações · Rota no mapa</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card Grande 4: Segurança e Suporte Próximo -->
+          <article class="bento-card bento-span-7 spotlight-card reveal-on-scroll">
+            <div class="bento-content">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <polyline points="9 12 11 14 15 10"></polyline>
+                </svg>
+              </div>
+              <h3>Segurança e atendimento próximo</h3>
+              <p>
+                Certificado de segurança (cadeado HTTPS), formulários protegidos e suporte direto com quem desenvolveu o seu projeto — sem robôs nem tickets intermináveis.
+              </p>
+            </div>
+            <div class="bento-visual visual-security" aria-hidden="true">
+              <div class="security-pill">
+                <span class="sec-dot"></span>
+                <span>Cadeado SSL ativo</span>
+              </div>
+              <div class="security-pill">
+                <span class="sec-dot"></span>
+                <span>Domínio no seu CNPJ</span>
+              </div>
+              <div class="security-pill">
+                <span class="sec-dot"></span>
+                <span>Suporte direto em Amparo</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Soluções / Serviços (com Spotlight + Border Beam no Card Destaque) -->
+    <section class="section section-surface" id="solucoes" aria-labelledby="solucoes-titulo">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <h2 id="solucoes-titulo" class="section-title">Soluções sob medida para cada fase da sua empresa</h2>
+          <p class="section-subtitle">
+            Escolha exatamente o formato que faz sentido para o seu objetivo hoje, com base pronta para crescer no futuro.
+          </p>
+        </div>
+
+        <div class="solutions-grid">
+          <article class="solution-card spotlight-card reveal-on-scroll">
+            <div class="solution-head">
+              <h3>Site Institucional</h3>
+              <p class="solution-tagline">Para consolidar autoridade e credibilidade</p>
+            </div>
+            <p class="solution-desc">
+              A vitrine oficial da sua marca na internet. Ideal para empresas que precisam apresentar história, serviços, equipe, localização e captar orçamentos qualificados.
+            </p>
+            <ul class="solution-list">
+              <li>Design exclusivo alinhado à sua marca</li>
+              <li>Páginas leves e adaptadas para celular e tablet</li>
+              <li>Integração com WhatsApp, formulário e Google Maps</li>
+              <li>Base de SEO técnico configurada para buscas locais</li>
+            </ul>
+            <a class="solution-cta" href="#contato" data-select-service="Site Institucional">
+              Orçar Site Institucional
+            </a>
+          </article>
+
+          <article class="solution-card solution-card-featured beam-card spotlight-card reveal-on-scroll">
+            <div class="solution-head">
+              <span class="featured-tag">Mais procurado</span>
+              <h3>Landing Page de Conversão</h3>
+              <p class="solution-tagline">Para campanhas, serviços específicos e anúncios</p>
+            </div>
+            <p class="solution-desc">
+              Página direta ao ponto, criada para transformar cliques do Google Ads, Instagram ou indicações em mensagens no WhatsApp e pedidos de orçamento.
+            </p>
+            <ul class="solution-list">
+              <li>Texto persuasivo focado no seu público-alvo</li>
+              <li>Carregamento instantâneo para reduzir perda de cliques</li>
+              <li>Botões de contato estrategicamente posicionados</li>
+              <li>Pronta para rastreamento de campanhas e métricas</li>
+            </ul>
+            <a class="solution-cta solution-cta-primary btn-shimmer" href="#contato" data-select-service="Landing Page de Conversão">
+              <span>Orçar Landing Page</span>
+            </a>
+          </article>
+
+          <article class="solution-card spotlight-card reveal-on-scroll">
+            <div class="solution-head">
+              <h3>E-commerce &amp; Presença Digital</h3>
+              <p class="solution-tagline">Para vender online ou exibir catálogo completo</p>
+            </div>
+            <p class="solution-desc">
+              Lojas virtuais, catálogos digitais com pedido via WhatsApp e reformulação completa de sites antigos que já não representam a qualidade do seu negócio.
+            </p>
+            <ul class="solution-list">
+              <li>Catálogo organizado por categorias e busca rápida</li>
+              <li>Fluxo de compra simples e seguro no celular</li>
+              <li>Modernização de sites antigos sem perder domínio</li>
+              <li>Treinamento prático para sua equipe atualizar itens</li>
+            </ul>
+            <a class="solution-cta" href="#contato" data-select-service="E-commerce ou Catálogo Digital">
+              Orçar Loja ou Catálogo
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Metodologia em 4 Passos (Linha de Conexão Animada + Spotlight) -->
+    <section class="section" id="processo" aria-labelledby="processo-titulo">
+      <div class="container">
+        <div class="section-header reveal-on-scroll">
+          <h2 id="processo-titulo" class="section-title">Do primeiro contato ao site no ar em 4 etapas claras</h2>
+          <p class="section-subtitle">
+            Você acompanha cada avanço e aprova o visual antes de publicarmos. Sem surpresas no prazo e sem complicação técnica.
+          </p>
+        </div>
+
+        <div class="process-track-wrap">
+          <div class="process-connector" aria-hidden="true"></div>
+          <ol class="process-grid">
+            <li class="process-step spotlight-card reveal-on-scroll">
+              <span class="step-number" aria-hidden="true">01</span>
+              <h3>Conversa &amp; Diagnóstico</h3>
+              <p>
+                Entendemos sua empresa, seus diferenciais e o perfil dos clientes que você deseja atrair em Amparo e região.
+              </p>
+            </li>
+
+            <li class="process-step spotlight-card reveal-on-scroll">
+              <span class="step-number" aria-hidden="true">02</span>
+              <h3>Estrutura &amp; Design</h3>
+              <p>
+                Organizamos textos, seções e identidade visual em um layout exclusivo. Você visualiza e aprova antes da programação.
+              </p>
+            </li>
+
+            <li class="process-step spotlight-card reveal-on-scroll">
+              <span class="step-number" aria-hidden="true">03</span>
+              <h3>Desenvolvimento &amp; Testes</h3>
+              <p>
+                Construímos o site com código limpo, validamos velocidade, responsividade em celulares reais, formulários e segurança.
+              </p>
+            </li>
+
+            <li class="process-step spotlight-card reveal-on-scroll">
+              <span class="step-number" aria-hidden="true">04</span>
+              <h3>Publicação &amp; Orientação</h3>
+              <p>
+                Colocamos o domínio no ar com certificado SSL ativo e entregamos tudo funcionando com suporte próximo pós-lançamento.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dúvidas Frequentes (Acordeão com Animação Suave CSS Grid) -->
+    <section class="section section-surface" id="duvidas" aria-labelledby="duvidas-titulo">
+      <div class="container faq-layout">
+        <div class="faq-intro reveal-on-scroll">
+          <h2 id="duvidas-titulo" class="section-title">Perguntas frequentes</h2>
+          <p class="section-subtitle">
+            Respostas diretas sobre prazo, domínio, alterações e acompanhamento para você decidir com segurança.
+          </p>
+          <p class="faq-extra">
+            Ficou com alguma dúvida específica sobre o seu ramo?
+            <a href="#contato">Envie uma mensagem abaixo</a> ou fale direto pelo WhatsApp.
+          </p>
+        </div>
+
+        <div class="faq-list reveal-on-scroll" id="faq-accordion">
+          <div class="faq-item is-open">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+                <span>Em quanto tempo meu site fica pronto?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel-inner">
+                <p>
+                  Uma landing page bem estruturada leva em média de 7 a 12 dias úteis. Sites institucionais completos costumam ficar prontos entre 15 e 25 dias úteis após a aprovação do conteúdo e da direção visual.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+                <span>O domínio (.com.br) e o site ficam no nome da minha empresa?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-panel-inner">
+                <p>
+                  Sim, 100&nbsp;%. Orientamos o registro do domínio diretamente no CPF ou CNPJ da sua empresa e entregamos todos os acessos. Você nunca fica refém de terceiros.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+                <span>Ainda não tenho fotos profissionais nem textos prontos. Vocês ajudam?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-panel-inner">
+                <p>
+                  Sim. A partir de uma conversa rápida sobre o seu negócio, estruturamos os textos comerciais com linguagem clara e orientamos quais fotos da sua empresa valorizam mais o projeto.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+                <span>O site vai aparecer nas pesquisas do Google?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-panel-inner">
+                <p>
+                  Todos os sites da <span translate="no">ARCAN</span> já saem configurados com SEO técnico (código semântico, carregamento rápido, títulos estruturados e dados locais de Amparo e região) e prontos para integração com o Perfil da Empresa no Google.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+                <span>Preciso pagar mensalidade obrigatória depois que o site fica pronto?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
+              <div class="faq-panel-inner">
+                <p>
+                  Não existe taxa escondida. Os únicos custos recorrentes de qualquer site são o registro anual do domínio e a hospedagem — e, se desejar, oferecemos planos opcionais de acompanhamento e atualizações contínuas.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seção de Contato e Conversão -->
+    <section class="section contact-section" id="contato" aria-labelledby="contato-titulo">
+      <div class="container contact-grid">
+        <div class="contact-info reveal-on-scroll">
+          <h2 id="contato-titulo" class="section-title">Vamos colocar sua empresa em destaque na internet</h2>
+          <p class="section-subtitle">
+            Conte rapidamente sobre o seu negócio. Respondemos com uma análise honesta e uma proposta clara, sem compromisso e sem termos complicados.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-detail">
+              <div class="detail-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <h3>Base Local</h3>
+                <p>Amparo&nbsp;–&nbsp;SP, com atendimento presencial na cidade e remoto para todo o Circuito das Águas.</p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="detail-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Atendimento Direto</h3>
+                <p>Segunda a sexta, das 9h às 18h, com resposta ágil por WhatsApp.</p>
+              </div>
+            </div>
+          </div>
+
+          <a
+            class="whatsapp-direct magnetic-btn"
+            href="https://wa.me/5519999990000?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20ARCAN%20e%20quero%20um%20or%C3%A7amento%20para%20o%20site%20da%20minha%20empresa."
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span>Prefere falar agora? Abrir WhatsApp</span>
+          </a>
+        </div>
+
+        <div class="contact-form-wrap spotlight-card reveal-on-scroll">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="nome">Seu nome</label>
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  autocomplete="name"
+                  placeholder="Ex.: Mariana Silva…"
+                  required
+                  aria-describedby="erro-nome"
+                >
+                <span class="field-error" id="erro-nome" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="empresa">Nome da empresa</label>
+                <input
+                  type="text"
+                  id="empresa"
+                  name="empresa"
+                  autocomplete="organization"
+                  placeholder="Ex.: Clínica Vita Amparo…"
+                  required
+                  aria-describedby="erro-empresa"
+                >
+                <span class="field-error" id="erro-empresa" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="whatsapp">WhatsApp ou telefone</label>
+                <input
+                  type="tel"
+                  id="whatsapp"
+                  name="whatsapp"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  placeholder="(19) 99999-0000…"
+                  required
+                  aria-describedby="erro-whatsapp"
+                >
+                <span class="field-error" id="erro-whatsapp" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="email">E-mail <span class="label-optional">(opcional)</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  inputmode="email"
+                  autocomplete="email"
+                  spellcheck="false"
+                  placeholder="contato@suaempresa.com.br…"
+                  aria-describedby="erro-email"
+                >
+                <span class="field-error" id="erro-email" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="servico">O que você precisa?</label>
+              <select id="servico" name="servico" required aria-describedby="erro-servico">
+                <option value="">Selecione uma opção…</option>
+                <option value="Site Institucional">Site Institucional</option>
+                <option value="Landing Page de Conversão">Landing Page de Conversão</option>
+                <option value="E-commerce ou Catálogo Digital">E-commerce ou Catálogo Digital</option>
+                <option value="Reformulação de site atual">Reformulação de site atual</option>
+              </select>
+              <span class="field-error" id="erro-servico" role="alert"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="mensagem">Fale um pouco sobre o seu objetivo</label>
+              <textarea
+                id="mensagem"
+                name="mensagem"
+                rows="4"
+                autocomplete="off"
+                placeholder="Ex.: Quero um site novo para aparecer no Google em Amparo e receber contatos no WhatsApp…"
+                required
+                aria-describedby="erro-mensagem"
+              ></textarea>
+              <span class="field-error" id="erro-mensagem" role="alert"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg btn-block btn-shimmer" id="submit-btn">
+              <span>Enviar Pedido de Orçamento</span>
+            </button>
+
+            <div class="form-feedback" id="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé Institucional Cinematic Dark -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand-logo" href="#topo" aria-label="ARCAN — Voltar ao topo">
+          <span translate="no">ARCAN</span>
+        </a>
+        <p class="footer-about">
+          Criação de sites institucionais, landing pages e presença digital de alta performance para empresas de Amparo&nbsp;–&nbsp;SP e região.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="#segmentos">Para Quem Fazemos</a></li>
+          <li><a href="#diferenciais">Diferenciais</a></li>
+          <li><a href="#solucoes">Soluções</a></li>
+          <li><a href="#processo">Como Funciona</a></li>
+          <li><a href="#duvidas">Dúvidas Frequentes</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Atuação Regional</h3>
+        <ul>
+          <li>Amparo&nbsp;–&nbsp;SP (Sede)</li>
+          <li>Pedreira e Jaguariúna</li>
+          <li>Serra Negra e Lindóia</li>
+          <li>Monte Alegre do Sul</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contato</h3>
+        <ul>
+          <li><a href="mailto:contato@arcan.com.br">contato@arcan.com.br</a></li>
+          <li><a href="https://wa.me/5519999990000" target="_blank" rel="noopener noreferrer">(19) 99999-0000</a></li>
+          <li><a href="#contato">Pedir orçamento online</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> <span translate="no">ARCAN</span>. Todos os direitos reservados.</p>
+      <p class="footer-location">Desenvolvido com foco em desempenho, segurança e resultado em Amparo&nbsp;–&nbsp;SP.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
