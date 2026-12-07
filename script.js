@@ -624,12 +624,8 @@
     const form = document.getElementById('contact-form');
     if (!form) return;
 
-    const submitBtn = document.getElementById('submit-btn');
-    const submitLabelEl = submitBtn ? submitBtn.querySelector('span') || submitBtn : null;
-    const feedbackEl = document.getElementById('form-feedback');
     const phoneInput = document.getElementById('whatsapp');
     let isDirty = false;
-    let isSubmitting = false;
 
     const validators = {
       nome(value) {
@@ -715,7 +711,7 @@
     });
 
     window.addEventListener('beforeunload', (event) => {
-      if (isDirty && !isSubmitting) {
+      if (isDirty) {
         event.preventDefault();
         event.returnValue = '';
       }
@@ -739,11 +735,6 @@
         return;
       }
 
-      isSubmitting = true;
-      submitBtn.disabled = true;
-      const originalLabel = submitLabelEl ? submitLabelEl.textContent : 'Enviar Pedido de Orçamento';
-      if (submitLabelEl) submitLabelEl.textContent = 'Enviando…';
-
       const formData = {
         nome: form.nome.value.trim(),
         empresa: form.empresa.value.trim(),
@@ -760,35 +751,8 @@
         `Resumo: ${formData.mensagem}`
       );
 
-      window.setTimeout(() => {
-        isSubmitting = false;
-        isDirty = false;
-        submitBtn.disabled = false;
-        if (submitLabelEl) submitLabelEl.textContent = originalLabel;
-
-        if (feedbackEl) {
-          feedbackEl.hidden = false;
-          feedbackEl.replaceChildren();
-
-          const title = document.createElement('strong');
-          title.textContent = `Pedido recebido, ${formData.nome}.`;
-
-          const text = document.createElement('p');
-          text.textContent =
-            `Registramos os dados da ${formData.empresa} para “${formData.servico}”. ` +
-            'Em breve entraremos em contato pelo WhatsApp informado.';
-
-          const waLink = document.createElement('a');
-          waLink.href = `https://wa.me/5519999775983?text=${whatsappSummary}`;
-          waLink.target = '_blank';
-          waLink.rel = 'noopener noreferrer';
-          waLink.textContent = 'Quer agilizar? Enviar este resumo direto no WhatsApp';
-
-          feedbackEl.append(title, text, waLink);
-        }
-
-        form.reset();
-      }, 450);
+      isDirty = false;
+      window.location.assign(`https://wa.me/5519999775983?text=${whatsappSummary}`);
     });
   }
 

@@ -2012,33 +2012,6 @@ textarea {
   display: none;
 }
 
-.form-feedback {
-  padding: 16px 18px;
-  border-radius: var(--radius-sm);
-  font-size: 0.94rem;
-  line-height: 1.55;
-  background-color: var(--bg);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--red);
-  color: var(--text);
-}
-
-.form-feedback strong {
-  display: block;
-  color: #FFFFFF;
-  margin-bottom: 4px;
-}
-
-.form-feedback a {
-  display: inline-block;
-  margin-top: 8px;
-  color: var(--text);
-  font-weight: 700;
-  text-decoration: underline;
-  text-decoration-color: var(--red);
-  text-underline-offset: 3px;
-}
-
 /* ==========================================================================
    Rodapé Institucional Cinematic Dark
    ========================================================================== */
