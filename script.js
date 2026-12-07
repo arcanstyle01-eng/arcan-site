@@ -779,7 +779,7 @@
             'Em breve entraremos em contato pelo WhatsApp informado.';
 
           const waLink = document.createElement('a');
-          waLink.href = `https://wa.me/5519999990000?text=${whatsappSummary}`;
+          waLink.href = `https://wa.me/5519999775983?text=${whatsappSummary}`;
           waLink.target = '_blank';
           waLink.rel = 'noopener noreferrer';
           waLink.textContent = 'Quer agilizar? Enviar este resumo direto no WhatsApp';
